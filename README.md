@@ -2,6 +2,16 @@
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
+
+TODO: 
+[] remove docusaurus artifacts
+[] generate own images and branding
+[] add more detailed intro
+[] build quickstart project
+[] deploy site
+[] add to website and UI frontend
+
+
 ## Installation
 
 ```bash
