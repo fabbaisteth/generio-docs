@@ -1,0 +1,11 @@
+{
+    "label": "Blender Plugin",
+    "position": 4,
+    "className": "hidden",
+
+    "link": {
+      "type": "generated-index",
+      "description": "Learn hwo to use the Blender plugin to import and work with 3D models."
+    }
+  }
+  
